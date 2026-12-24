@@ -40,7 +40,7 @@ Want a turnkey 100% original 1080p 60fps Game-CG boot animation pack (zero water
 Requirements: Windows 10 / 11 (uses built-in .NET Framework 4.x — zero external SDK required).
 
 ```powershell
-git clone https://github.com/<your-username>/codex-dragon-boot-pro.git
+git clone https://github.com/pundeersuvash1994-prog/codex-dragon-boot-pro.git
 cd codex-dragon-boot-pro
 
 # 1. Place your own 1080p MP4 at media\startup_ultimate_hud_60fps.mp4 (or edit config.json)
