@@ -1,0 +1,9 @@
+# Do not push paid full-resolution media packs or local logs/backups to public GitHub repo
+media/*.mp4
+!docs/preview_demo.gif
+!docs/preview_demo_watermarked.mp4
+logs/
+backup/
+qa/
+*.exe
+*.lnk

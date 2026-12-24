@@ -1,0 +1,18 @@
+{
+  "DisplayName": "Codex Dragon Boot Pro",
+  "Video": "media\\startup_ultimate_hud_60fps.mp4",
+  "AppLaunch": "auto",
+  "ProcessPathContains": "OpenAI.Codex_",
+  "ProcessNames": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "Fullscreen": true,
+  "HoldAt": 12.15,
+  "TransitionStart": 12.65,
+  "TransitionEnd": 13.92,
+  "MaxWaitSeconds": 45,
+  "Volume": 0.70,
+  "FallbackWidth": 1920,
+  "FallbackHeight": 1080
+}
